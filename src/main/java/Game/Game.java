@@ -8,6 +8,8 @@ public class Game {
 
   public static void start() {
     introduction();
+    askIfUserWantsToPlay();
+    askPlayersAmount();
   }
 
   public static void introduction() {
@@ -17,9 +19,6 @@ public class Game {
 
     System.out.println(
         "Featuring randomly generated maps and dungeons, random items and attributes, random enemies and abilities, status effects, skills, classes, bosses, and equipment!");
-
-    askIfUserWantsToPlay();
-    askPlayersAmount();
   }
 
   public static void clearScreen() {
@@ -41,6 +40,7 @@ public class Game {
         case "N" -> {
           clearScreen();
           System.out.println("Goodbye! Have a great day!\n");
+          System.exit(0);
           break infiniteLoop;
         }
         default -> System.out.println("Please enter a valid option (Y/N).");
